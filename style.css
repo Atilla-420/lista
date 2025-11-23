@@ -1,0 +1,36 @@
+#main{
+    background: url(winter-2054297_1280.jpg) no-repeat;
+    background-size: cover;
+}
+#lista{
+    margin-top: 25px;
+    margin-left: 10px;
+}
+h1{
+    text-align: center;
+}
+
+h2,p{
+    text-align: center;
+}
+p{
+    font-weight: bolder;
+    font-size: 25px;
+}
+#tuty{
+    background: url(kiemelt-hirek-18-nagyon-vicces-karacsonyi-kosztum-a-hazi-kedvencnek.jpg) no-repeat;
+    background-size: cover;
+    color: aqua;
+}
+a{
+    color: black;
+}
+a:hover{
+    color: black;
+}
+footer{
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+}
